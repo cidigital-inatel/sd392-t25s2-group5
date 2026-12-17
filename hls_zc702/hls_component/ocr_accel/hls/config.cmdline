@@ -1,0 +1,3 @@
+relativeroot=E:/OCR/sd392-t25s2-group5/hls_zc702/hls_component
+original_argv=-c --mode hls --config E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\hls_config.cfg --work_dir ocr_accel 
+

@@ -1,0 +1,15 @@
+[
+  {
+    "directory": "E:\\OCR\\sd392-t25s2-group5\\hls_zc702\\hls_component",
+    "arguments": [
+      "C:\\AMDDesignTools\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\AMDDesignTools\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\AMDDesignTools\\2025.2\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=ocr_accel",
+      "-c",
+      "E:\\OCR\\sd392-t25s2-group5\\hls_zc702\\ocr_accel.cpp"
+    ],
+    "file": "E:\\OCR\\sd392-t25s2-group5\\hls_zc702\\ocr_accel.cpp"
+  }
+]

@@ -1,0 +1,312 @@
+  **** HLS Build v2025.2 6295257
+INFO: [HLS 200-2005] Using work_dir E:/OCR/sd392-t25s2-group5/hls_zc702/hls_component/ocr_accel 
+INFO: [HLS 200-2176] Writing Vitis IDE component file E:/OCR/sd392-t25s2-group5/hls_zc702/hls_component/ocr_accel/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'E:/OCR/sd392-t25s2-group5/hls_zc702/hls_component/ocr_accel'.
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=../ocr_accel.cpp' from hls_config.cfg(8)
+INFO: [HLS 200-10] Adding design file 'E:/OCR/sd392-t25s2-group5/hls_zc702/ocr_accel.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=../ocr_accel.h' from hls_config.cfg(9)
+INFO: [HLS 200-10] Adding design file 'E:/OCR/sd392-t25s2-group5/hls_zc702/ocr_accel.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=../pesos_emnist_int8.h' from hls_config.cfg(10)
+INFO: [HLS 200-10] Adding design file 'E:/OCR/sd392-t25s2-group5/hls_zc702/pesos_emnist_int8.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=ocr_accel' from hls_config.cfg(7)
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xc7z020clg484-1' from hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xc7z020-clg484-1'
+INFO: [HLS 200-1465] Applying config ini 'clock=10ns' from hls_config.cfg(11)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from hls_config.cfg(5)
+INFO: [HLS 200-2176] Writing Vitis IDE component file E:/OCR/sd392-t25s2-group5/hls_zc702/hls_component/ocr_accel/vitis-comp.json
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 2 seconds. CPU system time: 2 seconds. Elapsed time: 10.18 seconds; current allocated memory: 135.645 MB.
+INFO: [HLS 200-2191] C-Synthesis will use clang-16 as the compiler
+INFO: [HLS 200-10] Analyzing design file '../ocr_accel.cpp' ... 
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 35.492 seconds; current allocated memory: 138.164 MB.
+INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
+INFO: [HLS 200-1995] There were 835 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details (E:/OCR/sd392-t25s2-group5/hls_zc702/hls_component/ocr_accel/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 456 instructions in the design after the 'Unroll/Inline (step 1)' phase of compilation. See the Design Size Report for more details (E:/OCR/sd392-t25s2-group5/hls_zc702/hls_component/ocr_accel/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 397 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details (E:/OCR/sd392-t25s2-group5/hls_zc702/hls_component/ocr_accel/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 360 instructions in the design after the 'Unroll/Inline (step 3)' phase of compilation. See the Design Size Report for more details (E:/OCR/sd392-t25s2-group5/hls_zc702/hls_component/ocr_accel/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 321 instructions in the design after the 'Unroll/Inline (step 4)' phase of compilation. See the Design Size Report for more details (E:/OCR/sd392-t25s2-group5/hls_zc702/hls_component/ocr_accel/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 321 instructions in the design after the 'Array/Struct (step 1)' phase of compilation. See the Design Size Report for more details (E:/OCR/sd392-t25s2-group5/hls_zc702/hls_component/ocr_accel/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 321 instructions in the design after the 'Array/Struct (step 2)' phase of compilation. See the Design Size Report for more details (E:/OCR/sd392-t25s2-group5/hls_zc702/hls_component/ocr_accel/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 321 instructions in the design after the 'Array/Struct (step 3)' phase of compilation. See the Design Size Report for more details (E:/OCR/sd392-t25s2-group5/hls_zc702/hls_component/ocr_accel/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 321 instructions in the design after the 'Array/Struct (step 4)' phase of compilation. See the Design Size Report for more details (E:/OCR/sd392-t25s2-group5/hls_zc702/hls_component/ocr_accel/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 382 instructions in the design after the 'Array/Struct (step 5)' phase of compilation. See the Design Size Report for more details (E:/OCR/sd392-t25s2-group5/hls_zc702/hls_component/ocr_accel/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 381 instructions in the design after the 'Performance (step 1)' phase of compilation. See the Design Size Report for more details (E:/OCR/sd392-t25s2-group5/hls_zc702/hls_component/ocr_accel/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 351 instructions in the design after the 'Performance (step 2)' phase of compilation. See the Design Size Report for more details (E:/OCR/sd392-t25s2-group5/hls_zc702/hls_component/ocr_accel/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 328 instructions in the design after the 'Performance (step 3)' phase of compilation. See the Design Size Report for more details (E:/OCR/sd392-t25s2-group5/hls_zc702/hls_component/ocr_accel/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 328 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details (E:/OCR/sd392-t25s2-group5/hls_zc702/hls_component/ocr_accel/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 316 instructions in the design after the 'HW Transforms (step 1)' phase of compilation. See the Design Size Report for more details (E:/OCR/sd392-t25s2-group5/hls_zc702/hls_component/ocr_accel/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 365 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details (E:/OCR/sd392-t25s2-group5/hls_zc702/hls_component/ocr_accel/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 214-178] Inlining function 'hls::axis<ap_uint<8>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()' into 'ocr_accel(hls::stream<hls::axis<ap_uint<8>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)' (../ocr_accel.cpp:6:0)
+INFO: [HLS 214-178] Inlining function 'hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()' into 'ocr_accel(hls::stream<hls::axis<ap_uint<8>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)' (../ocr_accel.cpp:6:0)
+INFO: [HLS 214-437] Disabling loop flattening for loop 'FC2_OUTPUT'. (../ocr_accel.cpp:131:17)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 30.154 seconds; current allocated memory: 139.930 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.003 seconds; current allocated memory: 139.930 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.219 seconds; current allocated memory: 151.277 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.195 seconds; current allocated memory: 153.668 MB.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (../ocr_accel.cpp:47:1) to (../ocr_accel.cpp:46:46) in function 'ocr_accel'... converting 3 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (../ocr_accel.cpp:87:1) to (../ocr_accel.cpp:86:51) in function 'ocr_accel'... converting 3 basic blocks.
+INFO: [XFORM 203-11] Balancing expressions in function 'ocr_accel' (../ocr_accel.cpp:3:51)...3 expression(s) balanced.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 3.539 seconds; current allocated memory: 176.273 MB.
+INFO: [HLS 200-2061] Successfully converted nested loops 'READ_INPUT'(../ocr_accel.cpp:23:17) and 'VITIS_LOOP_24_1'(../ocr_accel.cpp:24:26) in function 'ocr_accel' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_45_6'(../ocr_accel.cpp:45:42) and 'VITIS_LOOP_46_7'(../ocr_accel.cpp:46:46) in function 'ocr_accel' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_39_5'(../ocr_accel.cpp:39:38) and 'VITIS_LOOP_45_6'(../ocr_accel.cpp:45:42) in function 'ocr_accel' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_38_4'(../ocr_accel.cpp:38:34) and 'VITIS_LOOP_39_5'(../ocr_accel.cpp:39:38) in function 'ocr_accel' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_34_3'(../ocr_accel.cpp:34:30) and 'VITIS_LOOP_38_4'(../ocr_accel.cpp:38:34) in function 'ocr_accel' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_33_2'(../ocr_accel.cpp:33:26) and 'VITIS_LOOP_34_3'(../ocr_accel.cpp:34:30) in function 'ocr_accel' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'CONV1_POOL1'(../ocr_accel.cpp:32:18) and 'VITIS_LOOP_33_2'(../ocr_accel.cpp:33:26) in function 'ocr_accel' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_85_13'(../ocr_accel.cpp:85:47) and 'VITIS_LOOP_86_14'(../ocr_accel.cpp:86:51) in function 'ocr_accel' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_84_12'(../ocr_accel.cpp:84:43) and 'VITIS_LOOP_85_13'(../ocr_accel.cpp:85:47) in function 'ocr_accel' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_79_11'(../ocr_accel.cpp:79:39) and 'VITIS_LOOP_84_12'(../ocr_accel.cpp:84:43) in function 'ocr_accel' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_78_10'(../ocr_accel.cpp:78:35) and 'VITIS_LOOP_79_11'(../ocr_accel.cpp:79:39) in function 'ocr_accel' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_75_9'(../ocr_accel.cpp:75:30) and 'VITIS_LOOP_78_10'(../ocr_accel.cpp:78:35) in function 'ocr_accel' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_74_8'(../ocr_accel.cpp:74:26) and 'VITIS_LOOP_75_9'(../ocr_accel.cpp:75:30) in function 'ocr_accel' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'CONV2_POOL2'(../ocr_accel.cpp:73:18) and 'VITIS_LOOP_74_8'(../ocr_accel.cpp:74:26) in function 'ocr_accel' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_116_16'(../ocr_accel.cpp:116:32) and 'VITIS_LOOP_117_17'(../ocr_accel.cpp:117:36) in function 'ocr_accel' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_115_15'(../ocr_accel.cpp:115:28) and 'VITIS_LOOP_116_16'(../ocr_accel.cpp:116:32) in function 'ocr_accel' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'FC1_LAYER'(../ocr_accel.cpp:113:16) and 'VITIS_LOOP_115_15'(../ocr_accel.cpp:115:28) in function 'ocr_accel' into perfectly nested loops.
+INFO: [XFORM 203-541] Flattening a loop nest 'READ_INPUT' (../ocr_accel.cpp:23:17) in function 'ocr_accel'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_45_6' (../ocr_accel.cpp:45:42) in function 'ocr_accel'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_39_5' (../ocr_accel.cpp:39:38) in function 'ocr_accel'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_38_4' (../ocr_accel.cpp:38:34) in function 'ocr_accel'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_34_3' (../ocr_accel.cpp:34:30) in function 'ocr_accel'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_33_2' (../ocr_accel.cpp:33:26) in function 'ocr_accel'.
+INFO: [XFORM 203-541] Flattening a loop nest 'CONV1_POOL1' (../ocr_accel.cpp:32:18) in function 'ocr_accel'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_85_13' (../ocr_accel.cpp:85:47) in function 'ocr_accel'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_84_12' (../ocr_accel.cpp:84:43) in function 'ocr_accel'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_79_11' (../ocr_accel.cpp:79:39) in function 'ocr_accel'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_78_10' (../ocr_accel.cpp:78:35) in function 'ocr_accel'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_75_9' (../ocr_accel.cpp:75:30) in function 'ocr_accel'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_74_8' (../ocr_accel.cpp:74:26) in function 'ocr_accel'.
+INFO: [XFORM 203-541] Flattening a loop nest 'CONV2_POOL2' (../ocr_accel.cpp:73:18) in function 'ocr_accel'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_116_16' (../ocr_accel.cpp:116:32) in function 'ocr_accel'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_115_15' (../ocr_accel.cpp:115:28) in function 'ocr_accel'.
+INFO: [XFORM 203-541] Flattening a loop nest 'FC1_LAYER' (../ocr_accel.cpp:113:16) in function 'ocr_accel'.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.988 seconds; current allocated memory: 218.637 MB.
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'ocr_accel' ...
+WARNING: [SYN 201-103] Legalizing function name 'ocr_accel_Pipeline_CONV2_POOL2_VITIS_LOOP_74_8_VITIS_LOOP_75_9_VITIS_LOOP_78_10_' to 'ocr_accel_Pipeline_CONV2_POOL2_VITIS_LOOP_74_8_VITIS_LOOP_75_9_VITIS_LOOP_78_10_s'.
+WARNING: [SYN 201-103] Legalizing function name 'ocr_accel_Pipeline_FC1_LAYER_VITIS_LOOP_115_15_VITIS_LOOP_116_16_VITIS_LOOP_117_' to 'ocr_accel_Pipeline_FC1_LAYER_VITIS_LOOP_115_15_VITIS_LOOP_116_16_VITIS_LOOP_117_s'.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'ocr_accel_Pipeline_READ_INPUT_VITIS_LOOP_24_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'READ_INPUT_VITIS_LOOP_24_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 3, loop 'READ_INPUT_VITIS_LOOP_24_1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 2.81 seconds; current allocated memory: 222.488 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.046 seconds; current allocated memory: 223.527 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'ocr_accel_Pipeline_CONV1_POOL1_VITIS_LOOP_33_2_VITIS_LOOP_34_3_VITIS_LOOP_38_4_V' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=acc_8) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-61] Pipelining loop 'CONV1_POOL1_VITIS_LOOP_33_2_VITIS_LOOP_34_3_VITIS_LOOP_38_4_VITIS_LOOP_39_5_VITIS_LOOP_45_6_VITIS_LOOP_46_7'.
+WARNING: [HLS 200-887] Cannot meet target clock period from 'add' operation 32 bit of DSP[247] ('acc', ../ocr_accel.cpp:52) to 'store' operation ('acc_write_ln42', ../ocr_accel.cpp:42) of variable 'select_ln33_2', ../ocr_accel.cpp:33 32 bit on local variable 'acc', ../ocr_accel.cpp:42 (combination delay: 8.5866 ns) to honor II or Latency constraint in region 'CONV1_POOL1_VITIS_LOOP_33_2_VITIS_LOOP_34_3_VITIS_LOOP_38_4_VITIS_LOOP_39_5_VITIS_LOOP_45_6_VITIS_LOOP_46_7'.
+Resolution: For help on HLS 200-887 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-887.html
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 10, loop 'CONV1_POOL1_VITIS_LOOP_33_2_VITIS_LOOP_34_3_VITIS_LOOP_38_4_VITIS_LOOP_39_5_VITIS_LOOP_45_6_VITIS_LOOP_46_7'
+WARNING: [HLS 200-871] Estimated clock period (10.687 ns) exceeds the target (target clock period: 10.000 ns, clock uncertainty: 2.700 ns, effective delay budget: 7.300 ns).
+Resolution: For help on HLS 200-871 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-871.html
+WARNING: [HLS 200-1016] The critical path in module 'ocr_accel_Pipeline_CONV1_POOL1_VITIS_LOOP_33_2_VITIS_LOOP_34_3_VITIS_LOOP_38_4_V' consists of the following:
+	'add' operation 32 bit of DSP[247] ('acc', ../ocr_accel.cpp:52) [247]  (2.100 ns)
+	'select' operation 32 bit ('acc', ../ocr_accel.cpp:50) [248]  (0.978 ns)
+	'store' operation ('acc_write_ln42', ../ocr_accel.cpp:42) of variable 'acc', ../ocr_accel.cpp:50 32 bit on local variable 'acc', ../ocr_accel.cpp:42 [305]  (1.707 ns)
+	'load' operation 32 bit ('acc_load') on local variable 'acc', ../ocr_accel.cpp:42 [50]  (0.000 ns)
+	'select' operation 32 bit ('acc_14_mid2173', ../ocr_accel.cpp:32) [89]  (0.000 ns)
+	'select' operation 32 bit ('acc_14_mid2127', ../ocr_accel.cpp:32) [108]  (0.698 ns)
+	'select' operation 32 bit ('acc_14_mid292', ../ocr_accel.cpp:32) [123]  (0.000 ns)
+	'select' operation 32 bit ('acc_14_mid267', ../ocr_accel.cpp:32) [139]  (0.698 ns)
+	'select' operation 32 bit ('select_ln33_2', ../ocr_accel.cpp:33) [181]  (0.698 ns)
+	'store' operation ('acc_write_ln42', ../ocr_accel.cpp:42) of variable 'select_ln33_2', ../ocr_accel.cpp:33 32 bit on local variable 'acc', ../ocr_accel.cpp:42 [183]  (1.707 ns)
+	'load' operation 32 bit ('acc_load_3', ../ocr_accel.cpp:52) on local variable 'acc', ../ocr_accel.cpp:42 [189]  (0.000 ns)
+	'add' operation 32 bit of DSP[247] ('acc', ../ocr_accel.cpp:52) [247]  (2.100 ns)
+
+Resolution: For help on HLS 200-1016 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.356 seconds; current allocated memory: 226.805 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 3.484 seconds; current allocated memory: 226.805 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'ocr_accel_Pipeline_CONV2_POOL2_VITIS_LOOP_74_8_VITIS_LOOP_75_9_VITIS_LOOP_78_10_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=acc_7) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-61] Pipelining loop 'CONV2_POOL2_VITIS_LOOP_74_8_VITIS_LOOP_75_9_VITIS_LOOP_78_10_VITIS_LOOP_79_11_VITIS_LOOP_84_12_VITIS_LOOP_85_13_VITIS_LOOP_86_14'.
+WARNING: [HLS 200-887] Cannot meet target clock period from 'select' operation 32 bit ('acc', ../ocr_accel.cpp:90) to 'add' operation 32 bit of DSP[290] ('acc', ../ocr_accel.cpp:92) (combination delay: 8.5866 ns) to honor II or Latency constraint in region 'CONV2_POOL2_VITIS_LOOP_74_8_VITIS_LOOP_75_9_VITIS_LOOP_78_10_VITIS_LOOP_79_11_VITIS_LOOP_84_12_VITIS_LOOP_85_13_VITIS_LOOP_86_14'.
+Resolution: For help on HLS 200-887 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-887.html
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 13, loop 'CONV2_POOL2_VITIS_LOOP_74_8_VITIS_LOOP_75_9_VITIS_LOOP_78_10_VITIS_LOOP_79_11_VITIS_LOOP_84_12_VITIS_LOOP_85_13_VITIS_LOOP_86_14'
+WARNING: [HLS 200-871] Estimated clock period (10.687 ns) exceeds the target (target clock period: 10.000 ns, clock uncertainty: 2.700 ns, effective delay budget: 7.300 ns).
+Resolution: For help on HLS 200-871 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-871.html
+WARNING: [HLS 200-1016] The critical path in module 'ocr_accel_Pipeline_CONV2_POOL2_VITIS_LOOP_74_8_VITIS_LOOP_75_9_VITIS_LOOP_78_10_s' consists of the following:
+	'add' operation 32 bit of DSP[290] ('acc', ../ocr_accel.cpp:92) [290]  (2.100 ns)
+	'select' operation 32 bit ('acc', ../ocr_accel.cpp:90) [291]  (0.978 ns)
+	'store' operation ('acc_write_ln82', ../ocr_accel.cpp:82) of variable 'acc', ../ocr_accel.cpp:90 32 bit on local variable 'acc', ../ocr_accel.cpp:82 [357]  (1.707 ns)
+	'load' operation 32 bit ('acc_load') on local variable 'acc', ../ocr_accel.cpp:82 [56]  (0.000 ns)
+	'select' operation 32 bit ('acc_18_mid2457', ../ocr_accel.cpp:73) [100]  (0.000 ns)
+	'select' operation 32 bit ('acc_18_mid2398', ../ocr_accel.cpp:73) [123]  (0.698 ns)
+	'select' operation 32 bit ('acc_18_mid2350', ../ocr_accel.cpp:73) [140]  (0.000 ns)
+	'select' operation 32 bit ('acc_18_mid2314', ../ocr_accel.cpp:73) [158]  (0.698 ns)
+	'select' operation 32 bit ('select_ln74_2', ../ocr_accel.cpp:74) [213]  (0.698 ns)
+	'store' operation ('acc_write_ln82', ../ocr_accel.cpp:82) of variable 'select_ln74_2', ../ocr_accel.cpp:74 32 bit on local variable 'acc', ../ocr_accel.cpp:82 [215]  (1.707 ns)
+	'load' operation 32 bit ('acc_load_2', ../ocr_accel.cpp:92) on local variable 'acc', ../ocr_accel.cpp:82 [221]  (0.000 ns)
+	'add' operation 32 bit of DSP[290] ('acc', ../ocr_accel.cpp:92) [290]  (2.100 ns)
+
+Resolution: For help on HLS 200-1016 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.42 seconds; current allocated memory: 231.031 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 3.449 seconds; current allocated memory: 231.035 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'ocr_accel_Pipeline_FC1_LAYER_VITIS_LOOP_115_15_VITIS_LOOP_116_16_VITIS_LOOP_117_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=acc_4) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln120_1) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-61] Pipelining loop 'FC1_LAYER_VITIS_LOOP_115_15_VITIS_LOOP_116_16_VITIS_LOOP_117_17'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 11, loop 'FC1_LAYER_VITIS_LOOP_115_15_VITIS_LOOP_116_16_VITIS_LOOP_117_17'
+WARNING: [HLS 200-871] Estimated clock period (8.074 ns) exceeds the target (target clock period: 10.000 ns, clock uncertainty: 2.700 ns, effective delay budget: 7.300 ns).
+Resolution: For help on HLS 200-871 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-871.html
+WARNING: [HLS 200-1016] The critical path in module 'ocr_accel_Pipeline_FC1_LAYER_VITIS_LOOP_115_15_VITIS_LOOP_116_16_VITIS_LOOP_117_s' consists of the following:
+	'add' operation 32 bit of DSP[116] ('acc', ../ocr_accel.cpp:120) [116]  (2.100 ns)
+	'store' operation ('acc_2_write_ln114', ../ocr_accel.cpp:114) of variable 'acc', ../ocr_accel.cpp:120 32 bit on local variable 'acc', ../ocr_accel.cpp:114 [146]  (1.588 ns)
+	'load' operation 32 bit ('acc_2_load', ../ocr_accel.cpp:115) on local variable 'acc', ../ocr_accel.cpp:114 [74]  (0.000 ns)
+	'select' operation 32 bit ('select_ln115_1', ../ocr_accel.cpp:115) [76]  (0.698 ns)
+	'store' operation ('acc_2_write_ln114', ../ocr_accel.cpp:114) of variable 'select_ln115_1', ../ocr_accel.cpp:115 32 bit on local variable 'acc', ../ocr_accel.cpp:114 [77]  (1.588 ns)
+	'load' operation 32 bit ('acc_2_load_1', ../ocr_accel.cpp:120) on local variable 'acc', ../ocr_accel.cpp:114 [80]  (0.000 ns)
+	'add' operation 32 bit of DSP[116] ('acc', ../ocr_accel.cpp:120) [116]  (2.100 ns)
+
+Resolution: For help on HLS 200-1016 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.18 seconds; current allocated memory: 231.164 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.058 seconds; current allocated memory: 231.250 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'ocr_accel_Pipeline_VITIS_LOOP_133_18' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=acc_1) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_133_18'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 5, loop 'VITIS_LOOP_133_18'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.066 seconds; current allocated memory: 231.363 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 3.281 seconds; current allocated memory: 231.363 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'ocr_accel' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.047 seconds; current allocated memory: 231.406 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.037 seconds; current allocated memory: 231.648 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'ocr_accel_Pipeline_READ_INPUT_VITIS_LOOP_24_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'ocr_accel_Pipeline_READ_INPUT_VITIS_LOOP_24_1' pipeline 'READ_INPUT_VITIS_LOOP_24_1' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'ocr_accel_Pipeline_READ_INPUT_VITIS_LOOP_24_1'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.092 seconds; current allocated memory: 233.312 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'ocr_accel_Pipeline_CONV1_POOL1_VITIS_LOOP_33_2_VITIS_LOOP_34_3_VITIS_LOOP_38_4_V' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SYN 201-210] Renamed object name 'ocr_accel_Pipeline_CONV1_POOL1_VITIS_LOOP_33_2_VITIS_LOOP_34_3_VITIS_LOOP_38_4_V_conv1_w_ROM_AUTO_1R' to 'ocr_accel_Pipeline_CONV1_POOL1_VITIS_LOOP_33_2_VITIS_LOOP_34_3_VITIS_LOOP_38_bkb' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'ocr_accel_Pipeline_CONV1_POOL1_VITIS_LOOP_33_2_VITIS_LOOP_34_3_VITIS_LOOP_38_4_V_conv1_b_ROM_AUTO_1R' to 'ocr_accel_Pipeline_CONV1_POOL1_VITIS_LOOP_33_2_VITIS_LOOP_34_3_VITIS_LOOP_38_cud' due to the length limit 80
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'ocr_accel_Pipeline_CONV1_POOL1_VITIS_LOOP_33_2_VITIS_LOOP_34_3_VITIS_LOOP_38_4_V' pipeline 'CONV1_POOL1_VITIS_LOOP_33_2_VITIS_LOOP_34_3_VITIS_LOOP_38_4_VITIS_LOOP_39_5_VITIS_LOOP_45_6_VITIS_LOOP_46_7' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_8s_8s_32s_32_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'ocr_accel_Pipeline_CONV1_POOL1_VITIS_LOOP_33_2_VITIS_LOOP_34_3_VITIS_LOOP_38_4_V'.
+INFO: [RTMG 210-279] Implementing memory 'ocr_accel_ocr_accel_Pipeline_CONV1_POOL1_VITIS_LOOP_33_2_VITIS_LOOP_34_3_VITIS_LOOP_38_bkb' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ocr_accel_ocr_accel_Pipeline_CONV1_POOL1_VITIS_LOOP_33_2_VITIS_LOOP_34_3_VITIS_LOOP_38_cud' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.3 seconds; current allocated memory: 237.043 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'ocr_accel_Pipeline_CONV2_POOL2_VITIS_LOOP_74_8_VITIS_LOOP_75_9_VITIS_LOOP_78_10_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SYN 201-210] Renamed object name 'ocr_accel_Pipeline_CONV2_POOL2_VITIS_LOOP_74_8_VITIS_LOOP_75_9_VITIS_LOOP_78_10_s_conv2_w_ROM_1P_BRAM_1R' to 'ocr_accel_Pipeline_CONV2_POOL2_VITIS_LOOP_74_8_VITIS_LOOP_75_9_VITIS_LOOP_78_dEe' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'ocr_accel_Pipeline_CONV2_POOL2_VITIS_LOOP_74_8_VITIS_LOOP_75_9_VITIS_LOOP_78_10_s_conv2_b_ROM_AUTO_1R' to 'ocr_accel_Pipeline_CONV2_POOL2_VITIS_LOOP_74_8_VITIS_LOOP_75_9_VITIS_LOOP_78_eOg' due to the length limit 80
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'ocr_accel_Pipeline_CONV2_POOL2_VITIS_LOOP_74_8_VITIS_LOOP_75_9_VITIS_LOOP_78_10_s' pipeline 'CONV2_POOL2_VITIS_LOOP_74_8_VITIS_LOOP_75_9_VITIS_LOOP_78_10_VITIS_LOOP_79_11_VITIS_LOOP_84_12_VITIS_LOOP_85_13_VITIS_LOOP_86_14' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_8s_7ns_32s_32_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'ocr_accel_Pipeline_CONV2_POOL2_VITIS_LOOP_74_8_VITIS_LOOP_75_9_VITIS_LOOP_78_10_s'.
+INFO: [RTMG 210-279] Implementing memory 'ocr_accel_ocr_accel_Pipeline_CONV2_POOL2_VITIS_LOOP_74_8_VITIS_LOOP_75_9_VITIS_LOOP_78_dEe' using block ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ocr_accel_ocr_accel_Pipeline_CONV2_POOL2_VITIS_LOOP_74_8_VITIS_LOOP_75_9_VITIS_LOOP_78_eOg' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 3.874 seconds; current allocated memory: 247.219 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'ocr_accel_Pipeline_FC1_LAYER_VITIS_LOOP_115_15_VITIS_LOOP_116_16_VITIS_LOOP_117_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SYN 201-210] Renamed object name 'ocr_accel_Pipeline_FC1_LAYER_VITIS_LOOP_115_15_VITIS_LOOP_116_16_VITIS_LOOP_117_s_fc1_w_ROM_1P_BRAM_1R' to 'ocr_accel_Pipeline_FC1_LAYER_VITIS_LOOP_115_15_VITIS_LOOP_116_16_VITIS_LOOP_1fYi' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'ocr_accel_Pipeline_FC1_LAYER_VITIS_LOOP_115_15_VITIS_LOOP_116_16_VITIS_LOOP_117_s_fc1_b_ROM_AUTO_1R' to 'ocr_accel_Pipeline_FC1_LAYER_VITIS_LOOP_115_15_VITIS_LOOP_116_16_VITIS_LOOP_1g8j' due to the length limit 80
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'ocr_accel_Pipeline_FC1_LAYER_VITIS_LOOP_115_15_VITIS_LOOP_116_16_VITIS_LOOP_117_s' pipeline 'FC1_LAYER_VITIS_LOOP_115_15_VITIS_LOOP_116_16_VITIS_LOOP_117_17' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_7ns_6ns_19s_19_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_8s_7ns_32s_32_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_8ns_13ns_19_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'ocr_accel_Pipeline_FC1_LAYER_VITIS_LOOP_115_15_VITIS_LOOP_116_16_VITIS_LOOP_117_s'.
+INFO: [RTMG 210-279] Implementing memory 'ocr_accel_ocr_accel_Pipeline_FC1_LAYER_VITIS_LOOP_115_15_VITIS_LOOP_116_16_VITIS_LOOP_1fYi' using block ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ocr_accel_ocr_accel_Pipeline_FC1_LAYER_VITIS_LOOP_115_15_VITIS_LOOP_116_16_VITIS_LOOP_1g8j' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 4.464 seconds; current allocated memory: 319.250 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'ocr_accel_Pipeline_VITIS_LOOP_133_18' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'ocr_accel_Pipeline_VITIS_LOOP_133_18' pipeline 'VITIS_LOOP_133_18' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_8s_7ns_22s_22_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'ocr_accel_Pipeline_VITIS_LOOP_133_18'.
+INFO: [RTMG 210-279] Implementing memory 'ocr_accel_ocr_accel_Pipeline_VITIS_LOOP_133_18_fc2_w_ROM_AUTO_1R' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 3.814 seconds; current allocated memory: 319.250 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'ocr_accel' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low.
+INFO: [RTGEN 206-500] Setting interface mode on port 'ocr_accel/in_stream_V_data_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'ocr_accel/in_stream_V_keep_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'ocr_accel/in_stream_V_strb_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'ocr_accel/in_stream_V_last_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'ocr_accel/out_stream_V_data_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'ocr_accel/out_stream_V_keep_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'ocr_accel/out_stream_V_strb_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'ocr_accel/out_stream_V_last_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on function 'ocr_accel' to 's_axilite & ap_ctrl_hs'.
+INFO: [RTGEN 206-100] Bundling port 'return' to AXI-Lite port CTRL.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'ocr_accel'.
+INFO: [RTMG 210-279] Implementing memory 'ocr_accel_fc2_b_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-278] Implementing memory 'ocr_accel_img_in_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'ocr_accel_pool1_out_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'ocr_accel_pool2_out_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'ocr_accel_fc1_out_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.235 seconds; current allocated memory: 319.250 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 1.675 seconds; current allocated memory: 319.250 MB.
+INFO: [HLS 200-2225] Wrote inferred directives to file E:/OCR/sd392-t25s2-group5/hls_zc702/hls_component/ocr_accel/hls/syn/inferred_directives.ini
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 7.915 seconds; current allocated memory: 319.250 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for ocr_accel.
+INFO: [VLOG 209-307] Generating Verilog RTL for ocr_accel.
+INFO: [HLS 200-790] **** Loop Constraint Status: All loop constraints were satisfied.
+INFO: [HLS 200-789] **** Estimated Fmax: 93.58 MHz
+INFO: [HLS 200-112] Total CPU user time: 9 seconds. Total CPU system time: 3 seconds. Total elapsed time: 117.799 seconds; peak allocated memory: 319.250 MB.
+INFO: [v++ 60-791] Total elapsed time: 0h 2m 8s

@@ -1,0 +1,268 @@
+---
+MainSourceFile:  'E:/OCR/sd392-t25s2-group5/hls_zc702/hls_component/ocr_accel/hls/.autopilot/db/ocr_accel.pp.0.cpp'
+Diagnostics:
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_676_1:  '
+      FilePath:        'C:\AMDDesignTools\2025.2\Vitis\common\technology\autopilot\etc\ap_int_ref.h'
+      FileOffset:      676
+      Replacements:
+        - FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp'
+          Offset:          280131
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_676_1: '
+    Level:           Remark
+    BuildDirectory:  'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_690_1:  '
+      FilePath:        'C:\AMDDesignTools\2025.2\Vitis\common\technology\autopilot\etc\ap_int_ref.h'
+      FileOffset:      690
+      Replacements:
+        - FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp'
+          Offset:          280602
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_690_1: '
+    Level:           Remark
+    BuildDirectory:  'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_704_1:  '
+      FilePath:        'C:\AMDDesignTools\2025.2\Vitis\common\technology\autopilot\etc\ap_int_ref.h'
+      FileOffset:      704
+      Replacements:
+        - FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp'
+          Offset:          281074
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_704_1: '
+    Level:           Remark
+    BuildDirectory:  'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_1251_1:  '
+      FilePath:        'C:\AMDDesignTools\2025.2\Vitis\common\technology\autopilot\etc\ap_fixed_base.h'
+      FileOffset:      1251
+      Replacements:
+        - FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp'
+          Offset:          626477
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_1251_1: '
+    Level:           Remark
+    BuildDirectory:  'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_24_1:  '
+      FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\ocr_accel.cpp'
+      FileOffset:      24
+      Replacements:
+        - FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp'
+          Offset:          3944822
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_24_1: '
+    Level:           Remark
+    BuildDirectory:  'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_33_2:  '
+      FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\ocr_accel.cpp'
+      FileOffset:      33
+      Replacements:
+        - FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp'
+          Offset:          3945047
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_33_2: '
+    Level:           Remark
+    BuildDirectory:  'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_34_3:  '
+      FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\ocr_accel.cpp'
+      FileOffset:      34
+      Replacements:
+        - FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp'
+          Offset:          3945093
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_34_3: '
+    Level:           Remark
+    BuildDirectory:  'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_38_4:  '
+      FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\ocr_accel.cpp'
+      FileOffset:      38
+      Replacements:
+        - FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp'
+          Offset:          3945181
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_38_4: '
+    Level:           Remark
+    BuildDirectory:  'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_39_5:  '
+      FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\ocr_accel.cpp'
+      FileOffset:      39
+      Replacements:
+        - FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp'
+          Offset:          3945234
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_39_5: '
+    Level:           Remark
+    BuildDirectory:  'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_45_6:  '
+      FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\ocr_accel.cpp'
+      FileOffset:      45
+      Replacements:
+        - FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp'
+          Offset:          3945448
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_45_6: '
+    Level:           Remark
+    BuildDirectory:  'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_46_7:  '
+      FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\ocr_accel.cpp'
+      FileOffset:      46
+      Replacements:
+        - FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp'
+          Offset:          3945508
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_46_7: '
+    Level:           Remark
+    BuildDirectory:  'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_74_8:  '
+      FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\ocr_accel.cpp'
+      FileOffset:      74
+      Replacements:
+        - FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp'
+          Offset:          3946484
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_74_8: '
+    Level:           Remark
+    BuildDirectory:  'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_75_9:  '
+      FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\ocr_accel.cpp'
+      FileOffset:      75
+      Replacements:
+        - FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp'
+          Offset:          3946529
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_75_9: '
+    Level:           Remark
+    BuildDirectory:  'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_78_10:  '
+      FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\ocr_accel.cpp'
+      FileOffset:      78
+      Replacements:
+        - FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp'
+          Offset:          3946615
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_78_10: '
+    Level:           Remark
+    BuildDirectory:  'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_79_11:  '
+      FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\ocr_accel.cpp'
+      FileOffset:      79
+      Replacements:
+        - FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp'
+          Offset:          3946668
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_79_11: '
+    Level:           Remark
+    BuildDirectory:  'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_84_12:  '
+      FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\ocr_accel.cpp'
+      FileOffset:      84
+      Replacements:
+        - FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp'
+          Offset:          3946881
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_84_12: '
+    Level:           Remark
+    BuildDirectory:  'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_85_13:  '
+      FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\ocr_accel.cpp'
+      FileOffset:      85
+      Replacements:
+        - FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp'
+          Offset:          3946952
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_85_13: '
+    Level:           Remark
+    BuildDirectory:  'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_86_14:  '
+      FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\ocr_accel.cpp'
+      FileOffset:      86
+      Replacements:
+        - FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp'
+          Offset:          3947016
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_86_14: '
+    Level:           Remark
+    BuildDirectory:  'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_115_15:  '
+      FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\ocr_accel.cpp'
+      FileOffset:      115
+      Replacements:
+        - FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp'
+          Offset:          3948118
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_115_15: '
+    Level:           Remark
+    BuildDirectory:  'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_116_16:  '
+      FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\ocr_accel.cpp'
+      FileOffset:      116
+      Replacements:
+        - FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp'
+          Offset:          3948164
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_116_16: '
+    Level:           Remark
+    BuildDirectory:  'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_117_17:  '
+      FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\ocr_accel.cpp'
+      FileOffset:      117
+      Replacements:
+        - FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp'
+          Offset:          3948210
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_117_17: '
+    Level:           Remark
+    BuildDirectory:  'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_133_18:  '
+      FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\ocr_accel.cpp'
+      FileOffset:      133
+      Replacements:
+        - FilePath:        'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp'
+          Offset:          3948720
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_133_18: '
+    Level:           Remark
+    BuildDirectory:  'E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component'
+...

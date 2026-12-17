@@ -1,0 +1,110 @@
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:2258:5: remark: Added loop label VITIS_LOOP_676_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^
+    VITIS_LOOP_676_1: 
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:2258:5: note: FIX-IT applied suggested code changes
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:2272:5: remark: Added loop label VITIS_LOOP_690_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^
+    VITIS_LOOP_690_1: 
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:2272:5: note: FIX-IT applied suggested code changes
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:2286:5: remark: Added loop label VITIS_LOOP_704_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^
+    VITIS_LOOP_704_1: 
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:2286:5: note: FIX-IT applied suggested code changes
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:5806:7: remark: Added loop label VITIS_LOOP_1251_1:   [xilinx-label-all-loops]
+      for (i = 0; i < __N - 1; ++i) {
+      ^
+      VITIS_LOOP_1251_1: 
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:5806:7: note: FIX-IT applied suggested code changes
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76857:9: remark: Added loop label VITIS_LOOP_24_1:   [xilinx-label-all-loops]
+        for (int c = 0; c < 28; c++) {
+        ^
+        VITIS_LOOP_24_1: 
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76857:9: note: FIX-IT applied suggested code changes
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76866:9: remark: Added loop label VITIS_LOOP_33_2:   [xilinx-label-all-loops]
+        for (int pr = 0; pr < 14; pr++) {
+        ^
+        VITIS_LOOP_33_2: 
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76866:9: note: FIX-IT applied suggested code changes
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76867:13: remark: Added loop label VITIS_LOOP_34_3:   [xilinx-label-all-loops]
+            for (int pc = 0; pc < 14; pc++) {
+            ^
+            VITIS_LOOP_34_3: 
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76867:13: note: FIX-IT applied suggested code changes
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76871:17: remark: Added loop label VITIS_LOOP_38_4:   [xilinx-label-all-loops]
+                for (int kr = 0; kr < 2; kr++) {
+                ^
+                VITIS_LOOP_38_4: 
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76871:17: note: FIX-IT applied suggested code changes
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76872:21: remark: Added loop label VITIS_LOOP_39_5:   [xilinx-label-all-loops]
+                    for (int kc = 0; kc < 2; kc++) {
+                    ^
+                    VITIS_LOOP_39_5: 
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76872:21: note: FIX-IT applied suggested code changes
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76878:25: remark: Added loop label VITIS_LOOP_45_6:   [xilinx-label-all-loops]
+                        for (int i = -1; i <= 1; i++) {
+                        ^
+                        VITIS_LOOP_45_6: 
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76878:25: note: FIX-IT applied suggested code changes
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76879:29: remark: Added loop label VITIS_LOOP_46_7:   [xilinx-label-all-loops]
+                            for (int j = -1; j <= 1; j++) {
+                            ^
+                            VITIS_LOOP_46_7: 
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76879:29: note: FIX-IT applied suggested code changes
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76907:9: remark: Added loop label VITIS_LOOP_74_8:   [xilinx-label-all-loops]
+        for (int pr = 0; pr < 7; pr++) {
+        ^
+        VITIS_LOOP_74_8: 
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76907:9: note: FIX-IT applied suggested code changes
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76908:13: remark: Added loop label VITIS_LOOP_75_9:   [xilinx-label-all-loops]
+            for (int pc = 0; pc < 7; pc++) {
+            ^
+            VITIS_LOOP_75_9: 
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76908:13: note: FIX-IT applied suggested code changes
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76911:17: remark: Added loop label VITIS_LOOP_78_10:   [xilinx-label-all-loops]
+                for (int kr = 0; kr < 2; kr++) {
+                ^
+                VITIS_LOOP_78_10: 
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76911:17: note: FIX-IT applied suggested code changes
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76912:21: remark: Added loop label VITIS_LOOP_79_11:   [xilinx-label-all-loops]
+                    for (int kc = 0; kc < 2; kc++) {
+                    ^
+                    VITIS_LOOP_79_11: 
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76912:21: note: FIX-IT applied suggested code changes
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76917:25: remark: Added loop label VITIS_LOOP_84_12:   [xilinx-label-all-loops]
+                        for (int ic_ch = 0; ic_ch < 32; ic_ch++) {
+                        ^
+                        VITIS_LOOP_84_12: 
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76917:25: note: FIX-IT applied suggested code changes
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76918:29: remark: Added loop label VITIS_LOOP_85_13:   [xilinx-label-all-loops]
+                            for (int i = -1; i <= 1; i++) {
+                            ^
+                            VITIS_LOOP_85_13: 
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76918:29: note: FIX-IT applied suggested code changes
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76919:33: remark: Added loop label VITIS_LOOP_86_14:   [xilinx-label-all-loops]
+                                for (int j = -1; j <= 1; j++) {
+                                ^
+                                VITIS_LOOP_86_14: 
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76919:33: note: FIX-IT applied suggested code changes
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76948:9: remark: Added loop label VITIS_LOOP_115_15:   [xilinx-label-all-loops]
+        for (int ch = 0; ch < 64; ch++) {
+        ^
+        VITIS_LOOP_115_15: 
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76948:9: note: FIX-IT applied suggested code changes
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76949:13: remark: Added loop label VITIS_LOOP_116_16:   [xilinx-label-all-loops]
+            for (int r = 0; r < 7; r++) {
+            ^
+            VITIS_LOOP_116_16: 
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76949:13: note: FIX-IT applied suggested code changes
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76950:17: remark: Added loop label VITIS_LOOP_117_17:   [xilinx-label-all-loops]
+                for (int c = 0; c < 7; c++) {
+                ^
+                VITIS_LOOP_117_17: 
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76950:17: note: FIX-IT applied suggested code changes
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76966:9: remark: Added loop label VITIS_LOOP_133_18:   [xilinx-label-all-loops]
+        for (int i = 0; i < 128; i++) {
+        ^
+        VITIS_LOOP_133_18: 
+E:\OCR\sd392-t25s2-group5\hls_zc702\hls_component\ocr_accel\hls\.autopilot\db\ocr_accel.pp.0.cpp:76966:9: note: FIX-IT applied suggested code changes

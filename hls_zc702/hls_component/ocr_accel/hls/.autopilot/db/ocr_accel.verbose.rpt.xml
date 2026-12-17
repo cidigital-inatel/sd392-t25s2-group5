@@ -1,0 +1,179 @@
+<profile>
+
+<section name = "Vitis HLS Report for 'ocr_accel'" level="0">
+<item name = "Date">Fri Dec 11 02:12:16 2026
+</item>
+<item name = "Version">2025.2 (Build 6295257 on Nov 12 2025)</item>
+<item name = "Project">ocr_accel</item>
+<item name = "Solution">hls (Vivado IP Flow Target)</item>
+<item name = "Product family">zynq</item>
+<item name = "Target device">xc7z020-clg484-1</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">10.00 ns, 10.687 ns, 2.70 ns</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="8">, min, max, min, max, min, max, Type</keys>
+<column name="">4249259, 4249259, 45.410 ms, 45.410 ms, 4249260, 4249260, no</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
+<column name="grp_ocr_accel_Pipeline_READ_INPUT_VITIS_LOOP_24_1_fu_171">ocr_accel_Pipeline_READ_INPUT_VITIS_LOOP_24_1, 787, 787, 7.870 us, 7.870 us, 0, 0, loop pipeline stp</column>
+<column name="grp_ocr_accel_Pipeline_CONV1_POOL1_VITIS_LOOP_33_2_VITIS_LOOP_34_3_VITIS_LOOP_38_4_V_fu_184">ocr_accel_Pipeline_CONV1_POOL1_VITIS_LOOP_33_2_VITIS_LOOP_34_3_VITIS_LOOP_38_4_V, 225803, 225803, 2.413 ms, 2.413 ms, 0, 0, loop pipeline stp</column>
+<column name="grp_ocr_accel_Pipeline_CONV2_POOL2_VITIS_LOOP_74_8_VITIS_LOOP_75_9_VITIS_LOOP_78_10_s_fu_194">ocr_accel_Pipeline_CONV2_POOL2_VITIS_LOOP_74_8_VITIS_LOOP_75_9_VITIS_LOOP_78_10_s, 3612685, 3612685, 38.607 ms, 38.607 ms, 0, 0, loop pipeline stp</column>
+<column name="grp_ocr_accel_Pipeline_FC1_LAYER_VITIS_LOOP_115_15_VITIS_LOOP_116_16_VITIS_LOOP_117_s_fu_204">ocr_accel_Pipeline_FC1_LAYER_VITIS_LOOP_115_15_VITIS_LOOP_116_16_VITIS_LOOP_117_s, 401419, 401419, 4.014 ms, 4.014 ms, 0, 0, loop pipeline stp</column>
+<column name="grp_ocr_accel_Pipeline_VITIS_LOOP_133_18_fu_214">ocr_accel_Pipeline_VITIS_LOOP_133_18, 133, 133, 1.330 us, 1.330 us, 0, 0, loop pipeline stp</column>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+<column name="- FC2_OUTPUT">8556, 8556, 138, -, -, 62, no</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Utilization Estimates" level="0">
+<item name = "Summary"><table name="" hasTotal="1">
+<keys size="6">Name, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="DSP">-, -, -, -, -</column>
+<column name="Expression">-, -, 0, 42, -</column>
+<column name="FIFO">-, -, -, -, -</column>
+<column name="Instance">278, 6, 4453, 5688, -</column>
+<column name="Memory">7, -, 15, 22, 0</column>
+<column name="Multiplexer">-, -, 0, 240, -</column>
+<column name="Register">-, -, 46, -, -</column>
+<specialColumn name="Available">280, 220, 106400, 53200, 0</specialColumn>
+<specialColumn name="Utilization (%)">101, 2, 4, 11, 0</specialColumn>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="1">
+<keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="CTRL_s_axi_U">CTRL_s_axi, 0, 0, 36, 40, 0</column>
+<column name="grp_ocr_accel_Pipeline_CONV1_POOL1_VITIS_LOOP_33_2_VITIS_LOOP_34_3_VITIS_LOOP_38_4_V_fu_184">ocr_accel_Pipeline_CONV1_POOL1_VITIS_LOOP_33_2_VITIS_LOOP_34_3_VITIS_LOOP_38_4_V, 1, 1, 1536, 2004, 0</column>
+<column name="grp_ocr_accel_Pipeline_CONV2_POOL2_VITIS_LOOP_74_8_VITIS_LOOP_75_9_VITIS_LOOP_78_10_s_fu_194">ocr_accel_Pipeline_CONV2_POOL2_VITIS_LOOP_74_8_VITIS_LOOP_75_9_VITIS_LOOP_78_10_s, 16, 1, 1936, 2402, 0</column>
+<column name="grp_ocr_accel_Pipeline_FC1_LAYER_VITIS_LOOP_115_15_VITIS_LOOP_116_16_VITIS_LOOP_117_s_fu_204">ocr_accel_Pipeline_FC1_LAYER_VITIS_LOOP_115_15_VITIS_LOOP_116_16_VITIS_LOOP_117_s, 257, 3, 806, 949, 0</column>
+<column name="grp_ocr_accel_Pipeline_READ_INPUT_VITIS_LOOP_24_1_fu_171">ocr_accel_Pipeline_READ_INPUT_VITIS_LOOP_24_1, 0, 0, 35, 162, 0</column>
+<column name="grp_ocr_accel_Pipeline_VITIS_LOOP_133_18_fu_214">ocr_accel_Pipeline_VITIS_LOOP_133_18, 4, 1, 104, 131, 0</column>
+</table>
+</item>
+<item name = "DSP"><table name="" hasTotal="0">
+<keys size="3">Instance, Module, Expression</keys>
+</table>
+</item>
+<item name = "Memory"><table name="" hasTotal="1">
+<keys size="10">Memory, Module, BRAM_18K, FF, LUT, URAM, Words, Bits, Banks, W*Bits*Banks</keys>
+<column name="fc1_out_U">fc1_out_RAM_AUTO_1R1W, 0, 7, 14, 0, 128, 7, 1, 896</column>
+<column name="fc2_b_U">fc2_b_ROM_AUTO_1R, 0, 8, 8, 0, 62, 8, 1, 496</column>
+<column name="img_in_U">img_in_RAM_AUTO_1R1W, 1, 0, 0, 0, 784, 8, 1, 6272</column>
+<column name="pool1_out_U">pool1_out_RAM_AUTO_1R1W, 4, 0, 0, 0, 6272, 7, 1, 43904</column>
+<column name="pool2_out_U">pool2_out_RAM_AUTO_1R1W, 2, 0, 0, 0, 3136, 7, 1, 21952</column>
+</table>
+</item>
+<item name = "FIFO"><table name="" hasTotal="1">
+<keys size="8">Name, BRAM_18K, FF, LUT, URAM, Depth, Bits, Size:D*B</keys>
+</table>
+</item>
+<item name = "Expression"><table name="" hasTotal="1">
+<keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
+<column name="add_ln131_fu_238_p2">+, 0, 0, 14, 6, 1</column>
+<column name="icmp_ln131_fu_232_p2">icmp, 0, 0, 14, 6, 3</column>
+<column name="icmp_ln142_fu_271_p2">icmp, 0, 0, 14, 6, 3</column>
+</table>
+</item>
+<item name = "Multiplexer"><table name="" hasTotal="1">
+<keys size="5">Name, LUT, Input Size, Bits, Total Bits</keys>
+<column name="ap_NS_fsm">65, 15, 1, 15</column>
+<column name="fc1_out_address0">14, 3, 7, 21</column>
+<column name="fc1_out_ce0">14, 3, 1, 3</column>
+<column name="fc1_out_we0">9, 2, 1, 2</column>
+<column name="img_in_address0">14, 3, 10, 30</column>
+<column name="img_in_ce0">14, 3, 1, 3</column>
+<column name="img_in_we0">9, 2, 1, 2</column>
+<column name="in_stream_TREADY_int_regslice">9, 2, 1, 2</column>
+<column name="o_fu_116">9, 2, 6, 12</column>
+<column name="out_stream_TDATA_blk_n">9, 2, 1, 2</column>
+<column name="pool1_out_address0">14, 3, 13, 39</column>
+<column name="pool1_out_ce0">14, 3, 1, 3</column>
+<column name="pool1_out_we0">9, 2, 1, 2</column>
+<column name="pool2_out_address0">14, 3, 12, 36</column>
+<column name="pool2_out_ce0">14, 3, 1, 3</column>
+<column name="pool2_out_we0">9, 2, 1, 2</column>
+</table>
+</item>
+<item name = "Register"><table name="" hasTotal="1">
+<keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
+<column name="acc_1_reg_311">8, 0, 12, 4</column>
+<column name="ap_CS_fsm">14, 0, 14, 0</column>
+<column name="grp_ocr_accel_Pipeline_CONV1_POOL1_VITIS_LOOP_33_2_VITIS_LOOP_34_3_VITIS_LOOP_38_4_V_fu_184_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_ocr_accel_Pipeline_CONV2_POOL2_VITIS_LOOP_74_8_VITIS_LOOP_75_9_VITIS_LOOP_78_10_s_fu_194_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_ocr_accel_Pipeline_FC1_LAYER_VITIS_LOOP_115_15_VITIS_LOOP_116_16_VITIS_LOOP_117_s_fu_204_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_ocr_accel_Pipeline_READ_INPUT_VITIS_LOOP_24_1_fu_171_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_ocr_accel_Pipeline_VITIS_LOOP_133_18_fu_214_ap_start_reg">1, 0, 1, 0</column>
+<column name="icmp_ln142_reg_321">1, 0, 1, 0</column>
+<column name="o_1_reg_297">6, 0, 6, 0</column>
+<column name="o_fu_116">6, 0, 6, 0</column>
+<column name="shl_ln5_reg_316">6, 0, 13, 7</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Interface" level="0">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="6">RTL Ports, Dir, Bits, Protocol, Source Object, C Type</keys>
+<column name="s_axi_CTRL_AWVALID">in, 1, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_AWREADY">out, 1, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_AWADDR">in, 4, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_WVALID">in, 1, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_WREADY">out, 1, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_WDATA">in, 32, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_WSTRB">in, 4, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_ARVALID">in, 1, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_ARREADY">out, 1, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_ARADDR">in, 4, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_RVALID">out, 1, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_RREADY">in, 1, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_RDATA">out, 32, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_RRESP">out, 2, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_BVALID">out, 1, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_BREADY">in, 1, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_BRESP">out, 2, s_axi, CTRL, return void</column>
+<column name="ap_clk">in, 1, ap_ctrl_hs, ocr_accel, return value</column>
+<column name="ap_rst_n">in, 1, ap_ctrl_hs, ocr_accel, return value</column>
+<column name="interrupt">out, 1, ap_ctrl_hs, ocr_accel, return value</column>
+<column name="in_stream_TDATA">in, 8, axis, in_stream_V_data_V, pointer</column>
+<column name="in_stream_TVALID">in, 1, axis, in_stream_V_last_V, pointer</column>
+<column name="in_stream_TREADY">out, 1, axis, in_stream_V_last_V, pointer</column>
+<column name="in_stream_TLAST">in, 1, axis, in_stream_V_last_V, pointer</column>
+<column name="in_stream_TKEEP">in, 1, axis, in_stream_V_keep_V, pointer</column>
+<column name="in_stream_TSTRB">in, 1, axis, in_stream_V_strb_V, pointer</column>
+<column name="out_stream_TDATA">out, 32, axis, out_stream_V_data_V, pointer</column>
+<column name="out_stream_TVALID">out, 1, axis, out_stream_V_last_V, pointer</column>
+<column name="out_stream_TREADY">in, 1, axis, out_stream_V_last_V, pointer</column>
+<column name="out_stream_TLAST">out, 1, axis, out_stream_V_last_V, pointer</column>
+<column name="out_stream_TKEEP">out, 4, axis, out_stream_V_keep_V, pointer</column>
+<column name="out_stream_TSTRB">out, 4, axis, out_stream_V_strb_V, pointer</column>
+</table>
+</item>
+</section>
+</profile>

@@ -1,0 +1,21 @@
+{
+  "0": {
+    "basicblocks": 51,
+    "calls": "",
+    "control_depth": 2,
+    "def_use_depth": 6,
+    "file": "ocr_accel.cpp",
+    "fileloc": 3,
+    "instructions": 321,
+    "loads": {
+      "G": 8,
+      "L": 5
+    },
+    "memory_accesses": 14,
+    "name": "ocr_accel",
+    "stores": {
+      "L": 11
+    },
+    "total_instructions": 321
+  }
+}

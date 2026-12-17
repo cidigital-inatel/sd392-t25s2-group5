@@ -1,0 +1,210 @@
+
+
+================================================================
+== Vitis HLS Report for 'ocr_accel'
+================================================================
+* Date:           Fri Dec 11 02:12:16 2026
+
+* Version:        2025.2 (Build 6295257 on Nov 12 2025)
+* Project:        ocr_accel
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg484-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+-----------+------------+
+    |  Clock |  Target  | Estimated | Uncertainty|
+    +--------+----------+-----------+------------+
+    |ap_clk  |  10.00 ns|  10.687 ns|     2.70 ns|
+    +--------+----------+-----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+-----------+---------+---------+---------+
+    |  Latency (cycles) |   Latency (absolute)  |      Interval     | Pipeline|
+    |   min   |   max   |    min    |    max    |   min   |   max   |   Type  |
+    +---------+---------+-----------+-----------+---------+---------+---------+
+    |  4249259|  4249259|  45.410 ms|  45.410 ms|  4249260|  4249260|       no|
+    +---------+---------+-----------+-----------+---------+---------+---------+
+
+    + Detail: 
+        * Instance: 
+        +----------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------+---------+---------+-----------+-----------+-----+-----+-------------------+
+        |                                                                                              |                                                                                   |  Latency (cycles) |   Latency (absolute)  |  Interval |      Pipeline     |
+        |                                           Instance                                           |                                       Module                                      |   min   |   max   |    min    |    max    | min | max |        Type       |
+        +----------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------+---------+---------+-----------+-----------+-----+-----+-------------------+
+        |grp_ocr_accel_Pipeline_READ_INPUT_VITIS_LOOP_24_1_fu_171                                      |ocr_accel_Pipeline_READ_INPUT_VITIS_LOOP_24_1                                      |      787|      787|   7.870 us|   7.870 us|    0|    0|  loop pipeline stp|
+        |grp_ocr_accel_Pipeline_CONV1_POOL1_VITIS_LOOP_33_2_VITIS_LOOP_34_3_VITIS_LOOP_38_4_V_fu_184   |ocr_accel_Pipeline_CONV1_POOL1_VITIS_LOOP_33_2_VITIS_LOOP_34_3_VITIS_LOOP_38_4_V   |   225803|   225803|   2.413 ms|   2.413 ms|    0|    0|  loop pipeline stp|
+        |grp_ocr_accel_Pipeline_CONV2_POOL2_VITIS_LOOP_74_8_VITIS_LOOP_75_9_VITIS_LOOP_78_10_s_fu_194  |ocr_accel_Pipeline_CONV2_POOL2_VITIS_LOOP_74_8_VITIS_LOOP_75_9_VITIS_LOOP_78_10_s  |  3612685|  3612685|  38.607 ms|  38.607 ms|    0|    0|  loop pipeline stp|
+        |grp_ocr_accel_Pipeline_FC1_LAYER_VITIS_LOOP_115_15_VITIS_LOOP_116_16_VITIS_LOOP_117_s_fu_204  |ocr_accel_Pipeline_FC1_LAYER_VITIS_LOOP_115_15_VITIS_LOOP_116_16_VITIS_LOOP_117_s  |   401419|   401419|   4.014 ms|   4.014 ms|    0|    0|  loop pipeline stp|
+        |grp_ocr_accel_Pipeline_VITIS_LOOP_133_18_fu_214                                               |ocr_accel_Pipeline_VITIS_LOOP_133_18                                               |      133|      133|   1.330 us|   1.330 us|    0|    0|  loop pipeline stp|
+        +----------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------+---------+---------+-----------+-----------+-----+-----+-------------------+
+
+        * Loop: 
+        +--------------+---------+---------+----------+-----------+-----------+------+----------+
+        |              |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |   Loop Name  |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +--------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- FC2_OUTPUT  |     8556|     8556|       138|          -|          -|    62|        no|
+        +--------------+---------+---------+----------+-----------+-----------+------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|     42|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |      278|    6|    4453|   5688|    -|
+|Memory           |        7|    -|      15|     22|    0|
+|Multiplexer      |        -|    -|       0|    240|    -|
+|Register         |        -|    -|      46|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |      285|    6|    4514|   5992|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |      101|    2|       4|     11|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    +----------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------+---------+----+------+------+-----+
+    |                                           Instance                                           |                                       Module                                      | BRAM_18K| DSP|  FF  |  LUT | URAM|
+    +----------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------+---------+----+------+------+-----+
+    |CTRL_s_axi_U                                                                                  |CTRL_s_axi                                                                         |        0|   0|    36|    40|    0|
+    |grp_ocr_accel_Pipeline_CONV1_POOL1_VITIS_LOOP_33_2_VITIS_LOOP_34_3_VITIS_LOOP_38_4_V_fu_184   |ocr_accel_Pipeline_CONV1_POOL1_VITIS_LOOP_33_2_VITIS_LOOP_34_3_VITIS_LOOP_38_4_V   |        1|   1|  1536|  2004|    0|
+    |grp_ocr_accel_Pipeline_CONV2_POOL2_VITIS_LOOP_74_8_VITIS_LOOP_75_9_VITIS_LOOP_78_10_s_fu_194  |ocr_accel_Pipeline_CONV2_POOL2_VITIS_LOOP_74_8_VITIS_LOOP_75_9_VITIS_LOOP_78_10_s  |       16|   1|  1936|  2402|    0|
+    |grp_ocr_accel_Pipeline_FC1_LAYER_VITIS_LOOP_115_15_VITIS_LOOP_116_16_VITIS_LOOP_117_s_fu_204  |ocr_accel_Pipeline_FC1_LAYER_VITIS_LOOP_115_15_VITIS_LOOP_116_16_VITIS_LOOP_117_s  |      257|   3|   806|   949|    0|
+    |grp_ocr_accel_Pipeline_READ_INPUT_VITIS_LOOP_24_1_fu_171                                      |ocr_accel_Pipeline_READ_INPUT_VITIS_LOOP_24_1                                      |        0|   0|    35|   162|    0|
+    |grp_ocr_accel_Pipeline_VITIS_LOOP_133_18_fu_214                                               |ocr_accel_Pipeline_VITIS_LOOP_133_18                                               |        4|   1|   104|   131|    0|
+    +----------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------+---------+----+------+------+-----+
+    |Total                                                                                         |                                                                                   |      278|   6|  4453|  5688|    0|
+    +----------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------+---------+----+------+------+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    +-------------+-------------------------+---------+---+----+-----+------+-----+------+-------------+
+    |    Memory   |          Module         | BRAM_18K| FF| LUT| URAM| Words| Bits| Banks| W*Bits*Banks|
+    +-------------+-------------------------+---------+---+----+-----+------+-----+------+-------------+
+    |fc1_out_U    |fc1_out_RAM_AUTO_1R1W    |        0|  7|  14|    0|   128|    7|     1|          896|
+    |fc2_b_U      |fc2_b_ROM_AUTO_1R        |        0|  8|   8|    0|    62|    8|     1|          496|
+    |img_in_U     |img_in_RAM_AUTO_1R1W     |        1|  0|   0|    0|   784|    8|     1|         6272|
+    |pool1_out_U  |pool1_out_RAM_AUTO_1R1W  |        4|  0|   0|    0|  6272|    7|     1|        43904|
+    |pool2_out_U  |pool2_out_RAM_AUTO_1R1W  |        2|  0|   0|    0|  3136|    7|     1|        21952|
+    +-------------+-------------------------+---------+---+----+-----+------+-----+------+-------------+
+    |Total        |                         |        7| 15|  22|    0| 10382|   37|     5|        73520|
+    +-------------+-------------------------+---------+---+----+-----+------+-----+------+-------------+
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +----------------------+----------+----+---+----+------------+------------+
+    |     Variable Name    | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +----------------------+----------+----+---+----+------------+------------+
+    |add_ln131_fu_238_p2   |         +|   0|  0|  14|           6|           1|
+    |icmp_ln131_fu_232_p2  |      icmp|   0|  0|  14|           6|           3|
+    |icmp_ln142_fu_271_p2  |      icmp|   0|  0|  14|           6|           3|
+    +----------------------+----------+----+---+----+------------+------------+
+    |Total                 |          |   0|  0|  42|          18|           7|
+    +----------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +-------------------------------+----+-----------+-----+-----------+
+    |              Name             | LUT| Input Size| Bits| Total Bits|
+    +-------------------------------+----+-----------+-----+-----------+
+    |ap_NS_fsm                      |  65|         15|    1|         15|
+    |fc1_out_address0               |  14|          3|    7|         21|
+    |fc1_out_ce0                    |  14|          3|    1|          3|
+    |fc1_out_we0                    |   9|          2|    1|          2|
+    |img_in_address0                |  14|          3|   10|         30|
+    |img_in_ce0                     |  14|          3|    1|          3|
+    |img_in_we0                     |   9|          2|    1|          2|
+    |in_stream_TREADY_int_regslice  |   9|          2|    1|          2|
+    |o_fu_116                       |   9|          2|    6|         12|
+    |out_stream_TDATA_blk_n         |   9|          2|    1|          2|
+    |pool1_out_address0             |  14|          3|   13|         39|
+    |pool1_out_ce0                  |  14|          3|    1|          3|
+    |pool1_out_we0                  |   9|          2|    1|          2|
+    |pool2_out_address0             |  14|          3|   12|         36|
+    |pool2_out_ce0                  |  14|          3|    1|          3|
+    |pool2_out_we0                  |   9|          2|    1|          2|
+    +-------------------------------+----+-----------+-----+-----------+
+    |Total                          | 240|         53|   59|        177|
+    +-------------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +-----------------------------------------------------------------------------------------------------------+----+----+-----+-----------+
+    |                                                    Name                                                   | FF | LUT| Bits| Const Bits|
+    +-----------------------------------------------------------------------------------------------------------+----+----+-----+-----------+
+    |acc_1_reg_311                                                                                              |   8|   0|   12|          4|
+    |ap_CS_fsm                                                                                                  |  14|   0|   14|          0|
+    |grp_ocr_accel_Pipeline_CONV1_POOL1_VITIS_LOOP_33_2_VITIS_LOOP_34_3_VITIS_LOOP_38_4_V_fu_184_ap_start_reg   |   1|   0|    1|          0|
+    |grp_ocr_accel_Pipeline_CONV2_POOL2_VITIS_LOOP_74_8_VITIS_LOOP_75_9_VITIS_LOOP_78_10_s_fu_194_ap_start_reg  |   1|   0|    1|          0|
+    |grp_ocr_accel_Pipeline_FC1_LAYER_VITIS_LOOP_115_15_VITIS_LOOP_116_16_VITIS_LOOP_117_s_fu_204_ap_start_reg  |   1|   0|    1|          0|
+    |grp_ocr_accel_Pipeline_READ_INPUT_VITIS_LOOP_24_1_fu_171_ap_start_reg                                      |   1|   0|    1|          0|
+    |grp_ocr_accel_Pipeline_VITIS_LOOP_133_18_fu_214_ap_start_reg                                               |   1|   0|    1|          0|
+    |icmp_ln142_reg_321                                                                                         |   1|   0|    1|          0|
+    |o_1_reg_297                                                                                                |   6|   0|    6|          0|
+    |o_fu_116                                                                                                   |   6|   0|    6|          0|
+    |shl_ln5_reg_316                                                                                            |   6|   0|   13|          7|
+    +-----------------------------------------------------------------------------------------------------------+----+----+-----+-----------+
+    |Total                                                                                                      |  46|   0|   57|         11|
+    +-----------------------------------------------------------------------------------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++--------------------+-----+-----+------------+---------------------+--------------+
+|      RTL Ports     | Dir | Bits|  Protocol  |    Source Object    |    C Type    |
++--------------------+-----+-----+------------+---------------------+--------------+
+|s_axi_CTRL_AWVALID  |   in|    1|       s_axi|                 CTRL|   return void|
+|s_axi_CTRL_AWREADY  |  out|    1|       s_axi|                 CTRL|   return void|
+|s_axi_CTRL_AWADDR   |   in|    4|       s_axi|                 CTRL|   return void|
+|s_axi_CTRL_WVALID   |   in|    1|       s_axi|                 CTRL|   return void|
+|s_axi_CTRL_WREADY   |  out|    1|       s_axi|                 CTRL|   return void|
+|s_axi_CTRL_WDATA    |   in|   32|       s_axi|                 CTRL|   return void|
+|s_axi_CTRL_WSTRB    |   in|    4|       s_axi|                 CTRL|   return void|
+|s_axi_CTRL_ARVALID  |   in|    1|       s_axi|                 CTRL|   return void|
+|s_axi_CTRL_ARREADY  |  out|    1|       s_axi|                 CTRL|   return void|
+|s_axi_CTRL_ARADDR   |   in|    4|       s_axi|                 CTRL|   return void|
+|s_axi_CTRL_RVALID   |  out|    1|       s_axi|                 CTRL|   return void|
+|s_axi_CTRL_RREADY   |   in|    1|       s_axi|                 CTRL|   return void|
+|s_axi_CTRL_RDATA    |  out|   32|       s_axi|                 CTRL|   return void|
+|s_axi_CTRL_RRESP    |  out|    2|       s_axi|                 CTRL|   return void|
+|s_axi_CTRL_BVALID   |  out|    1|       s_axi|                 CTRL|   return void|
+|s_axi_CTRL_BREADY   |   in|    1|       s_axi|                 CTRL|   return void|
+|s_axi_CTRL_BRESP    |  out|    2|       s_axi|                 CTRL|   return void|
+|ap_clk              |   in|    1|  ap_ctrl_hs|            ocr_accel|  return value|
+|ap_rst_n            |   in|    1|  ap_ctrl_hs|            ocr_accel|  return value|
+|interrupt           |  out|    1|  ap_ctrl_hs|            ocr_accel|  return value|
+|in_stream_TDATA     |   in|    8|        axis|   in_stream_V_data_V|       pointer|
+|in_stream_TVALID    |   in|    1|        axis|   in_stream_V_last_V|       pointer|
+|in_stream_TREADY    |  out|    1|        axis|   in_stream_V_last_V|       pointer|
+|in_stream_TLAST     |   in|    1|        axis|   in_stream_V_last_V|       pointer|
+|in_stream_TKEEP     |   in|    1|        axis|   in_stream_V_keep_V|       pointer|
+|in_stream_TSTRB     |   in|    1|        axis|   in_stream_V_strb_V|       pointer|
+|out_stream_TDATA    |  out|   32|        axis|  out_stream_V_data_V|       pointer|
+|out_stream_TVALID   |  out|    1|        axis|  out_stream_V_last_V|       pointer|
+|out_stream_TREADY   |   in|    1|        axis|  out_stream_V_last_V|       pointer|
+|out_stream_TLAST    |  out|    1|        axis|  out_stream_V_last_V|       pointer|
+|out_stream_TKEEP    |  out|    4|        axis|  out_stream_V_keep_V|       pointer|
+|out_stream_TSTRB    |  out|    4|        axis|  out_stream_V_strb_V|       pointer|
++--------------------+-----+-----+------------+---------------------+--------------+
+
