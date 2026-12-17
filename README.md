@@ -14,12 +14,13 @@ O pipeline foi estruturado de forma modular em três etapas principais, cobrindo
 ```
 
 ### Estrutura do Repositório
-
 | Diretório | Etapa do Pipeline | Descrição e Artefatos Principais |
 | :--- | :--- | :--- |
-| **[`vitis_ai_flow/`](./vitis_ai_flow)** | **Treinamento, Quantização e Compilação** | Definição da arquitetura `EMNISTCNN`, pesos treinados (`FP32`), fluxo de quantização (`vai_q_pytorch`) e compilação para a arquitetura alvo `DPUCZDX8G_ISA1_B4096` (`vai_c_xir`), gerando o binário `.xmodel`. |
+| **[`sintetico/`](./sintetico)** | **Treinamento e Testes de Predição (`FP32`)** | Arquitetura `EMNISTCNN` (62 classes), pesos treinados (`modelo_emnist.pth`), menu CLI interativo (`menu.py`) e scripts de inferência para caractere (`predict.py`), palavra (`predict_word.py`) e frase em lote (`predict_frase.py`) com segmentação por projeção vertical e heurística de caixa. |
+| **[`vitis_ai_flow/`](./vitis_ai_flow)** | **Quantização e Compilação DPU** | Fluxo de quantização (`vai_q_pytorch`) e compilação para a arquitetura alvo `DPUCZDX8G_ISA1_B4096` (`vai_c_xir`), gerando o binário `.xmodel`. |
 | **[`vitis_ai_validation/`](./vitis_ai_validation)** | **Simulação Bit-Accurate e Ablação PTQ** | Validação funcional `INT8` em host `x86_64` via `pytorch_nndct` (contornando a ausência física do dispositivo `/dev/dpu` no ambiente de desenvolvimento) e estudo comparativo entre calibração sintética e calibração com caracteres tipográficos reais. |
 | **[`vitis_ai_runtime/`](./vitis_ai_runtime)** | **Implantação Nativa (VART)** | Script de inferência para o sistema embarcado alvo (`vart_inference_ocr.py`) utilizando as APIs oficiais `XIR` e `VART` para comunicação com o acelerador DPU, gerenciamento de tensores e pós-processamento (`Softmax`). |
+| **[`hls_zc702/`](./hls_zc702)** | **Síntese de Alto Nível (Vitis HLS 2025.2)** | Acelerador customizado `ocr_accel` em C++ (`INT8`, AXI4-Stream e AXI4-Lite) com *BatchNorm Folding* (`pesos_emnist_int8.h`) direcionado à placa ZC702 (`xc7z020clg484-1`). |
 
 ---
 

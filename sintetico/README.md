@@ -5,6 +5,57 @@
 
 Este documento descreve as etapas de engenharia de dados, modelagem convolucional e governança de métricas do script `train_and_evaluate.py`. O objetivo deste script é criar uma inteligência unificada capaz de reconhecer 62 classes de caracteres misturando caligrafia humana e fontes digitais sintéticas do Windows.
 
+# Módulo de Treinamento, Segmentação e Inferência OCR (`sintetico/`)
+
+Esta pasta reúne a arquitetura base da rede convolucional **`EMNISTCNN`** (62 classes alfanuméricas: `0–9`, `A–Z`, `a–z`), os pesos treinados em ponto flutuante (`modelo_emnist.pth`) e os scripts de teste de predição em três níveis de granularidade: caractere isolado, palavra e frase completa.
+
+## Estrutura dos Arquivos
+
+| Arquivo | Função |
+| :--- | :--- |
+| `menu.py` | Interface CLI interativa com renderização da imagem de entrada em meio-blocos ANSI (`▀`) no terminal e disparo dos modos de predição (`predict.py`, `predict_word.py` e `predict_frase.py`). |
+| `predict.py` | Inferência unitária de um caractere isolado (`28 × 28`), retornando a classe prevista e a confiança via `Softmax`. |
+| `predict_word.py` | Segmentação de uma palavra por histograma de projeção vertical e inferência sequencial caractere a caractere, seguida de pós-processamento heurístico. |
+| `predict_frase.py` | Segmentação de frases com detecção automática de espaços entre palavras, agrupamento dos recortes em lote (`torch.stack`) para inferência paralela em *batch* e medição de tempo por etapa. |
+| `predict_batching.py` | Script auxiliar presente no diretório para testes de inferência em lote. |
+| `emnist_synthetic_merge.py` | Script presente no diretório para composição do conjunto de dados. |
+| `train_and_evaluate.py` | Script presente no diretório para treinamento e avaliação do modelo. |
+| `modelo_emnist.pth` | Pesos treinados da rede `EMNISTCNN` (`FP32`) carregados pelos scripts de predição. |
+| `curvas_de_aprendizado.png` | Gráfico de acompanhamento das curvas de treinamento. |
+| `A.jpg`, `palavra_teste.jpg`, `palavra_teste2.jpg`, `frase.jpg`, `frase2.jpg`, `frase3.jpg`, `Iamtheone.jpg` | Imagens de teste usadas nos modos de predição (padrões do menu: `A.jpg`, `palavra_teste.jpg` e `frase2.jpg`). |
+
+## Arquitetura da Rede (`EMNISTCNN`)
+
+Todos os scripts de inferência compartilham a mesma definição em PyTorch (`num_classes=62`):
+
+* **`conv1`:** `Conv2d(1, 32, kernel_size=3, padding=1)` → `BatchNorm2d(32)` → `ReLU` → `MaxPool2d(kernel_size=2, stride=2)`.
+* **`conv2`:** `Conv2d(32, 64, kernel_size=3, padding=1)` → `BatchNorm2d(64)` → `ReLU` → `MaxPool2d(kernel_size=2, stride=2)`.
+* **`fc`:** `Linear(64 * 7 * 7, 128)` → `ReLU` → `Dropout(0.3)` → `Linear(128, 62)`.
+
+## Pipeline de Pré-processamento, Segmentação e Pós-processamento
+
+1. **Padronização de entrada (`28 × 28`):** Conversão para escala de cinza, inversão automática quando a intensidade média supera `127` (garantindo traço claro sobre fundo escuro) e normalização estatística com média `0.1736` e desvio padrão `0.3248`. No modo unitário (`predict.py`), o redimensionamento usa `Image.Resampling.LANCZOS`; nos modos segmentados (`predict_word.py` e `predict_frase.py`), aplica-se binarização de Otsu, margem proporcional `pad = max(w, h) // 4` com borda zero e redimensionamento via `cv2.INTER_AREA`.
+2. **Segmentação por projeção vertical (`predict_word.py` e `predict_frase.py`):** Soma os pixels binarizados por coluna (`axis=0`) para localizar intervalos de caracteres e recorta verticalmente pela projeção horizontal (`axis=1`), filtrando ruídos com `w > 1` e `h > 4`. Em `predict_frase.py`, intervalos entre caracteres maiores que `1.5 × média das larguras de espaço` (ou `10` pixels caso não haja espaços medidos) são convertidos em espaço entre palavras.
+3. **Inferência sequencial vs. em lote:** Enquanto `predict_word.py` executa um *forward* por caractere (`unsqueeze(0)`), `predict_frase.py` empilha todos os recortes da frase com `torch.stack` em um único tensor `[N, 1, 28, 28]` antes da chamada ao modelo.
+4. **Heurística de consistência de caixa (`aplicar_heuristica_por_perfil`):** Contabiliza votos entre indicadores maiúsculos (`ABDEFGHIJLMNQRTY`) e minúsculos (`abdefghijlmnqrty`) com confiança acima de `75.0%`. Quando o perfil predominante é minúsculo, converte `0 → o` e `1 → l` e aplica `.lower()`; quando maiúsculo, converte `o → 0`, `l → 1` e `I → 1` e aplica `.upper()`.
+
+## Como Executar
+
+A partir da pasta `sintetico/`:
+
+```bash
+# Menu interativo (opções [1] A.jpg, [2] palavra_teste.jpg, [3] frase2.jpg)
+python menu.py
+
+# Execução direta de cada script passando a imagem por argumento
+python predict.py A.jpg
+python predict_word.py palavra_teste.jpg
+python predict_frase.py frase2.jpg
+```
+
+> **Observação de portabilidade:** Os scripts `predict.py`, `predict_word.py` e `predict_frase.py` referenciam `E:\ocr\sd392-t25s2-group5\sintetico\modelo_emnist.pth` diretamente em `caminho_pesos`. Ao executar em outro diretório ou no Linux/WSL2, ajuste essa variável para um caminho relativo (ex.: `modelo_emnist.pth`).
+
+
 ---
 
 ## 🛠️ Engenharia de Dados Sintéticos Nativos
