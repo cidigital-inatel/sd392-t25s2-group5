@@ -1,6 +1,6 @@
 # Acelerador Customizado em Vitis HLS 2025.2 para a Placa ZC702
 
-Esta etapa documenta a implementação do **Caminho B**: construção de um núcleo acelerador dedicado (*custom IP core*) em C++ sintetizável no **Vitis HLS 2025.2** e integração no **Vivado 2025.2** para a placa **AMD/Xilinx ZC702** (`xc7z020clg484-1`), preservando os parâmetros de quantização `INT8` validados anteriormente no fluxo Vitis AI v3.5.
+Esta etapa documenta a implementação do um núcleo acelerador dedicado (*custom IP core*) em C++ sintetizável no **Vitis HLS 2025.2** e integração no **Vivado 2025.2** para a placa **AMD/Xilinx ZC702** (`xc7z020clg484-1`), preservando os parâmetros de quantização `INT8` validados anteriormente no fluxo Vitis AI v3.5.
 
 ## 1. Motivação Arquitetural
 
